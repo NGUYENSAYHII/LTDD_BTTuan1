@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0F7FA"  <!-- Màu nền xanh nhạt tương tự -->
+    tools:context=".ProfileActivity">
+
+    <!-- Nút back ở góc trái trên -->
+<ImageButton
+android:id="@+id/back_button"
+android:layout_width="48dp"
+android:layout_height="48dp"
+android:src="@drawable/ic_back"  <!-- Thay bằng icon back của bạn, hoặc dùng android:src="@android:drawable/ic_menu_revert" -->
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="16dp"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Nút edit ở góc phải trên -->
+<ImageButton
+android:id="@+id/edit_button"
+android:layout_width="48dp"
+android:layout_height="48dp"
+android:src="@drawable/ic_edit"  <!-- Thay bằng icon edit, hoặc dùng android:src="@android:drawable/ic_menu_edit" -->
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="16dp"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Ảnh đại diện tròn -->
+<de.hdodenhof.circleimageview.CircleImageView
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:id="@+id/profile_image"
+android:layout_width="120dp"
+android:layout_height="120dp"
+android:src="@drawable/your_photo"  <!-- Thay bằng hình ảnh cá nhân của bạn, đặt file ảnh vào res/drawable -->
+    app:civ_border_width="2dp"
+    app:civ_border_color="#FFFFFF"  <!-- Viền trắng nếu cần -->
+    app:layout_constraintTop_toBottomOf="@id/back_button"
+    app:layout_constraintBottom_toTopOf="@id/name_text"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="100dp" />  <!-- Khoảng cách từ trên xuống -->
+
+    <!-- Tên người dùng -->
+<TextView
+android:id="@+id/name_text"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Bui Tien Vy"  <!-- Thay bằng tên của bạn -->
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:textColor="#000000"
+    app:layout_constraintTop_toBottomOf="@id/profile_image"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="16dp" />
+
+    <!-- Địa chỉ -->
+<TextView
+android:id="@+id/location_text"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Tan Phu, HCMC"  <!-- Thay bằng địa chỉ của bạn -->
+    android:textSize="18sp"
+    android:textColor="#616161"
+    app:layout_constraintTop_toBottomOf="@id/name_text"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="8dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
